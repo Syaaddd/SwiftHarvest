@@ -29,3 +29,17 @@ VersionUpdateFormat.md
 
 # Temporary files
 *.tmp
+Thumbs.db
+.project
+.classpath
+dependency-reduced-pom.xml
+.env
+*.bak-pretranslation
+/target/
+/build/
+/.gradle/
+/bin/
+/.settings/
+/.idea/
+/.vscode/
+*.class
