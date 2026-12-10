@@ -1,9 +1,9 @@
 # ⚡ SwiftHarvest
 
-![Minecraft](https://img.shields.io/badge/Minecraft-1.21+-brightgreen.svg)
-![PaperMC](https://img.shields.io/badge/PaperMC-1.21.11+-brightgreen.svg)
-![Java](https://img.shields.io/badge/Java-21-orange.svg)
-![Version](https://img.shields.io/badge/version-1.3.0-blue.svg)
+![Minecraft](https://img.shields.io/badge/Minecraft-26.3+-brightgreen.svg)
+![PaperMC](https://img.shields.io/badge/PaperMC-26.3+-brightgreen.svg)
+![Java](https://img.shields.io/badge/Java-25-orange.svg)
+![Version](https://img.shields.io/badge/version-1.3.1-blue.svg)
 ![License](https://img.shields.io/badge/License-MIT-blue.svg)
 
 > **Mine Faster, Lag Less.** — The Ultimate VeinMiner & Timber Solution for PaperMC.
@@ -99,8 +99,8 @@ Mangrove, Cherry, Pale Oak
 ## 📦 Installation
 
 > **Requirements**
-> - **PaperMC** 1.21.11+ (or Purpur fork)
-> - **Java** 21
+> - **PaperMC** 26.3+ (or Purpur fork)
+> - **Java** 25
 
 ### Steps
 
@@ -349,7 +349,7 @@ SwiftHarvest registers a **custom region flag**: `swift-harvest`
 
 ### Prerequisites
 
-- **JDK** 21+
+- **JDK** 25+
 - **Maven** 3.9+
 
 ### Build
@@ -360,7 +360,7 @@ git clone https://github.com/Syaaddd/SwiftHarvest.git
 cd SwiftHarvest
 mvn clean package
 
-# Output: target/SwiftHarvest-1.3.0.jar
+# Output: target/SwiftHarvest-1.3.1.jar
 ```
 
 Or use the included scripts:
@@ -373,6 +373,16 @@ Or use the included scripts:
 ---
 
 ## 📖 Changelog
+
+### v1.3.1 — Paper 26.3 Support
+
+- 🔧 Rebuilt against **Paper 26.3** (`paper-api 26.3.build.273-stable`); `api-version` is now `26.3`
+- 🔧 Requires **Java 25** (Paper 26.1+ minimum)
+- 🔧 Replaced the deprecated `net.md_5.bungee.api.ChatColor` with Adventure's legacy serializer — `&` codes in `config.yml` / `messages.yml` behave exactly as before
+- 🔧 `PlayerInteractEvent#isCancelled()` (deprecated since 1.14) replaced with `useInteractedBlock() == Result.DENY`
+- 🔧 Plugin version now read from `plugin.yml` at runtime, so the boot log and `/swifthavert` help never drift again
+- 🔧 WorldGuard integration compiled against `worldguard-bukkit 7.0.21`
+- ✅ No config or message key changed — existing `config.yml` / `messages.yml` keep working as-is
 
 ### v1.3.0 — Core Improvements
 
