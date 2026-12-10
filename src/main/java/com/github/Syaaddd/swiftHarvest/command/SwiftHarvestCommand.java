@@ -61,7 +61,7 @@ public class SwiftHarvestCommand implements CommandExecutor {
             return true;
         }
 
-        sender.sendMessage(MessageUtils.colorize("&7=== SwiftHarvest v1.3.0 ==="));
+        sender.sendMessage(MessageUtils.colorize("&7=== SwiftHarvest v" + plugin.getPluginMeta().getVersion() + " ==="));
         sender.sendMessage(MessageUtils.colorize("&b/swifthavert reload &7- Reload configuration"));
         sender.sendMessage(MessageUtils.colorize("&b/swifthavert toggle &7- Toggle VeinMiner/Timber (players)"));
         return true;

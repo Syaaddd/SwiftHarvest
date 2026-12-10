@@ -19,7 +19,7 @@ public final class SwiftHarvest extends JavaPlugin {
 
     @Override
     public void onEnable() {
-        getLogger().info("SwiftHarvest v1.3.0 loading...");
+        getLogger().info("SwiftHarvest v" + getPluginMeta().getVersion() + " loading...");
 
         configManager = new SwiftHarvestConfig(this);
         cooldownManager = new CooldownManager();
