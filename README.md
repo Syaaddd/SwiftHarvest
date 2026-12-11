@@ -1,7 +1,7 @@
 # ⚡ SwiftHarvest
 
-![Minecraft](https://img.shields.io/badge/Minecraft-26.3+-brightgreen.svg)
-![PaperMC](https://img.shields.io/badge/PaperMC-26.3+-brightgreen.svg)
+![Minecraft](https://img.shields.io/badge/Minecraft-26.3%20%7C%2026.4-brightgreen.svg)
+![PaperMC](https://img.shields.io/badge/PaperMC-26.3%20%7C%2026.4-brightgreen.svg)
 ![Java](https://img.shields.io/badge/Java-25-orange.svg)
 ![Version](https://img.shields.io/badge/version-1.3.1-blue.svg)
 ![License](https://img.shields.io/badge/License-MIT-blue.svg)
@@ -79,19 +79,20 @@ Nether Quartz, Ancient Debris, Copper,
 Deepslate variants of all above + Glowstone
 ```
 
-#### Timber Logs (11 types)
+#### Timber Logs (12 types)
+
+```
+Oak, Spruce, Birch, Jungle, Acacia, Dark Oak,
+Mangrove, Cherry, Pale Oak, Poplar,
+Crimson Stem, Warped Stem
+```
+
+#### Timber Leaves (10 types)
 
 ```
 Oak, Spruce, Birch, Jungle, Acacia, Dark Oak,
 Mangrove, Cherry, Pale Oak,
-Crimson Stem, Warped Stem
-```
-
-#### Timber Leaves (9 types)
-
-```
-Oak, Spruce, Birch, Jungle, Acacia, Dark Oak,
-Mangrove, Cherry, Pale Oak
+Poplar (Red, Orange, Yellow)
 ```
 
 ---
@@ -99,7 +100,7 @@ Mangrove, Cherry, Pale Oak
 ## 📦 Installation
 
 > **Requirements**
-> - **PaperMC** 26.3+ (or Purpur fork)
+> - **PaperMC** 26.3 or 26.4 (or Purpur fork) — tested on 26.3 build 273 and 26.4 build 60
 > - **Java** 25
 
 ### Steps
@@ -377,6 +378,8 @@ Or use the included scripts:
 ### v1.3.1 — Paper 26.3 Support
 
 - 🔧 Rebuilt against **Paper 26.3** (`paper-api 26.3.build.273-stable`); `api-version` is now `26.3`
+- ✅ Verified on **Paper 26.4** (build 60, ALPHA) with the same jar — enable, config reload and commands run clean, so one build covers 26.3 and 26.4
+- ✨ **Timber now covers Poplar** (`POPLAR_LOG` + red / orange / yellow poplar leaves) — the wood family added in 26.3 was silently skipped before
 - 🔧 Requires **Java 25** (Paper 26.1+ minimum)
 - 🔧 Replaced the deprecated `net.md_5.bungee.api.ChatColor` with Adventure's legacy serializer — `&` codes in `config.yml` / `messages.yml` behave exactly as before
 - 🔧 `PlayerInteractEvent#isCancelled()` (deprecated since 1.14) replaced with `useInteractedBlock() == Result.DENY`

@@ -266,6 +266,7 @@ public class SwiftHarvestConfig {
         blocks.add(Material.MANGROVE_LOG);
         blocks.add(Material.CHERRY_LOG);
         blocks.add(Material.PALE_OAK_LOG);
+        blocks.add(Material.POPLAR_LOG);
         blocks.add(Material.CRIMSON_STEM);
         blocks.add(Material.WARPED_STEM);
         return blocks;
@@ -282,6 +283,9 @@ public class SwiftHarvestConfig {
         leaves.add(Material.MANGROVE_LEAVES);
         leaves.add(Material.CHERRY_LEAVES);
         leaves.add(Material.PALE_OAK_LEAVES);
+        leaves.add(Material.RED_POPLAR_LEAVES);
+        leaves.add(Material.ORANGE_POPLAR_LEAVES);
+        leaves.add(Material.YELLOW_POPLAR_LEAVES);
         return leaves;
     }
 
